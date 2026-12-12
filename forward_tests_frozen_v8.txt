@@ -1,0 +1,24 @@
+Selection, Not Extinction: forward tests, frozen wording
+Author: Tony Noel
+Research package version 8. The two test paragraphs and the two rule lines are copied unchanged from 01_Synthesis_Report.md (section 5.1 for H2, section 11 for H4) on Dec 11, 2026. The definitions, scoring notes and fund list below them were added the same day, before any qualifying statement.
+
+H2. Flight from the implicated asset
+
+**H2, forward test (pre-stated; the only confirmatory test in this section).** At the next official or lab statement that names a curve or scheme used by another large chain and not by Bitcoin, that chain's ex-stablecoin share should fall relative to BTC's over t-1 to t+3 under rules A2 and N, on CMC and CoinGecko. A rise on both providers counts against H2. Version 7 adds three rules: "large chain" means a top-20 asset by CMC market cap on the day before the statement, excluding stablecoins; the author classifies the statement and publishes the classification before any price is pulled; and if no qualifying statement occurs by Dec 31, 2027, the test is reported as not run. The author posts this wording publicly with a date before the paper is released, so the freeze can be checked. History of the wording: version 3 stated rules A and N; version 4 changed them to A2 and N (rule A can start before the news) and ruled that the Dec 6 BN254 advisory does not qualify (it named applications, and the EF said Ethereum's base layer was not at risk). Both changes were made after the Dec 6 result was known and neither had a log row in version 4; both are logged in version 5 (§13). The wording above, with version 7's three rules, is frozen for the paper. Mixed results (a fall on one provider, a rise on the other) are reported as mixed.
+
+Rules and measure used by the H2 test (section 5.1):
+- **A2, prospective first down day (v4):** the same test, searched only forward seven days from the news day, or from the reference date where there is no news day.
+- **N, news day:** the UTC day of the triggering news, where one exists.
+Rule A, which rule A2 searches forward only: the first UTC day with a BTC open-to-close loss of 5% or more.
+Ex-stablecoin share: an asset's market cap divided by total reported crypto market cap minus reported stablecoin supply. Changes run from the end of day t-1 to the end of day t+3.
+
+Scoring notes (they settle cases the wording above leaves open):
+1. "Fall relative to BTC's" means the ratio of the chain's ex-stablecoin share to BTC's ex-stablecoin share is lower at the end of t+3 than at the end of t-1. The ratio equals the chain's market cap divided by BTC's, so the stablecoin adjustment does not change the sign; each provider is still scored on its own data.
+2. If BTC has no open-to-close loss of 5% or more in the seven days searched by rule A2, rule A2 gives no start date, and the result is scored on rule N alone and reported that way.
+3. If one statement implicates more than one qualifying chain, each chain is scored and reported separately.
+
+H4. Gatekeepers set the clock and the default
+
+Forward test for H4 (proposed in version 7; approved by the author in version 8, and frozen): fix the list now (the sponsors of the twelve US spot bitcoin ETFs, eleven firms because Grayscale runs two; Coinbase Custody, Anchorage and BitGo; Circle and Tether; Coinbase, Binance and Kraken). By Dec 31, 2028, record whether any of them has published a dated post-quantum requirement for a chain or asset it supports. H4's "before attackers" clause is supported for a chain if such a requirement precedes any publicly demonstrated practical attack on that chain's signature scheme; it counts against H4 if a demonstrated attack comes first; it is reported as not run if neither happens by then.
+
+The twelve funds, as of Dec 11, 2026: IBIT (iShares, BlackRock), FBTC (Fidelity), GBTC and BTC Mini (Grayscale), ARKB (ARK 21Shares), BITB (Bitwise), BTCO (Invesco Galaxy), EZBC (Franklin), BRRR (CoinShares), HODL (VanEck), BTCW (WisdomTree), MSBT (Morgan Stanley).
